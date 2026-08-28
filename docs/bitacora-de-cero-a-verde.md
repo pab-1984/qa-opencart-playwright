@@ -10,8 +10,8 @@ Bitácora completa de cómo armamos, rompimos y arreglamos una suite de Playwrig
 2. [Reconocer el sitio antes de tocar código](#2-reconocer-el-sitio-antes-de-tocar-código)
 3. [Armar el Page Object Model](#3-armar-el-page-object-model)
 4. [Los tres escenarios de prueba](#4-los-tres-escenarios-de-prueba)
-5. [Bug real #1: el selector ambiguo](#5-bug-real-1-el-selector-ambiguo)
-6. [Bug real #2: la terminal que no respondía](#6-bug-real-2-la-terminal-que-no-respondía)
+5. [Bug #1: el selector ambiguo](#5-bug-1-el-selector-ambiguo)
+6. [Bug #2: la terminal que no respondía](#6-bug-2-la-terminal-que-no-respondía)
 7. [La corrida final, en limpio](#7-la-corrida-final-en-limpio)
 8. [Para la próxima clase](#8-para-la-próxima-clase)
 
@@ -166,7 +166,7 @@ Con las cuatro Page Objects (`HomePage`, `SearchResultsPage`, `ProductPage`, `Ca
 
 > **Nota del docente:** ese truco de pedir una cantidad absurdamente alta es importante: como el entorno lo usan decenas de alumnos a la vez, el stock real cambia todo el tiempo. Un test que dependiera de "hoy quedan 12 unidades" sería frágil. Pedir 1000 garantiza superar el stock disponible *sea cual sea*.
 
-## 5. Bug real #1: el selector ambiguo
+## 5. Bug #1: el selector ambiguo
 
 Primera corrida completa. Cinco tests en verde, uno rojo:
 
