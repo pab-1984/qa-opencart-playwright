@@ -24,7 +24,7 @@ npx playwright install chromium
 
 El segundo comando descarga el navegador que usan los tests (no se sube al repo).
 
-> Si en Windows `npx playwright ...` no hace nada (la terminal vuelve al prompt sin correr nada y sin error), usá `node node_modules/@playwright/test/cli.js ...` en su lugar. Los scripts de `npm` de este proyecto ya están armados así — ver la sección [Bug real #2](docs/bitacora-de-cero-a-verde.md#bug-real-2-la-terminal-que-no-respondía) de la bitácora.
+> Si en Windows `npx playwright ...` no hace nada (la terminal vuelve al prompt sin correr nada y sin error), usá `node node_modules/@playwright/test/cli.js ...` en su lugar. Los scripts de `npm` de este proyecto ya están armados así — ver la sección [Bug #2](docs/bitacora-de-cero-a-verde.md#bug-2-la-terminal-que-no-respondía) de la bitácora.
 
 ## Cómo correr los tests
 
