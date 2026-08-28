@@ -191,7 +191,7 @@ Con `>` le pedimos el hijo *directo* de `#cart`, y con `.dropdown-toggle` apunta
 
 > **Nota del docente:** este error no es un capricho de Playwright: es el **strict mode** haciendo su trabajo. Si un locator matchea más de un elemento y la acción no admite ambigüedad, el test falla en vez de "adivinar" cuál de los dos quisiste. Mejor un error claro en el momento que un test que aprieta el botón equivocado en silencio. Más sobre esto en la [clase teórica de selectores](clase-selectores.md).
 
-## 6. Bug real #2: la terminal que no respondía
+## 6. Bug #2: la terminal que no respondía
 
 Con el test corregido, tocaba mostrar la suite corriendo con navegador visible (`--headed`) para que se vea en clase. Y acá apareció el segundo problema, más traicionero porque no tira ningún error:
 
